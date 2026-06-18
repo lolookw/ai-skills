@@ -9,6 +9,7 @@ This repository stores reusable skills that can be copied into Codex, adapted in
 | Skill | Purpose |
 | --- | --- |
 | `question-first-architect` | Clarify intent, constraints, tradeoffs, and success criteria before substantial coding or design work. |
+| `human-commit-writer` | Write clear conventional commit messages without AI attribution or assistant-signature noise. |
 
 ## Layout
 
